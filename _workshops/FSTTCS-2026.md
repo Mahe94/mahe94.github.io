@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Recent Trends in Cryptography"
-description: "Recent Trends in Cryptography at FSTTCS 2026, December 19–20 at IIT Delhi: invited lectures, posters, lightning talks, schedule, and registration."
+description: "Recent Trends in Cryptography at FSTTCS 2026, December 19–20 at IIT Delhi: invited lectures, schedule, and registration."
 permalink: /workshops/FSTTCS-2026/
 hide_header: true
 flush_top: true
@@ -1040,7 +1040,7 @@ flush_top: true
           10:30&ndash;11:00
         </div>
         <div>
-          <div class="rtc-programme-title">Tea &amp; Posters</div>
+          <div class="rtc-programme-title">Tea</div>
         </div>
       </div>
 
@@ -1112,7 +1112,7 @@ flush_top: true
           15:30&ndash;16:00
         </div>
         <div>
-          <div class="rtc-programme-title">Tea &amp; Posters</div>
+          <div class="rtc-programme-title">Tea</div>
         </div>
       </div>
 
@@ -1152,7 +1152,7 @@ flush_top: true
           10:30&ndash;11:00
         </div>
         <div>
-          <div class="rtc-programme-title">Tea &amp; Posters</div>
+          <div class="rtc-programme-title">Tea</div>
         </div>
       </div>
 
@@ -1206,7 +1206,7 @@ flush_top: true
           15:30&ndash;16:00
         </div>
         <div>
-          <div class="rtc-programme-title">Tea &amp; Posters</div>
+          <div class="rtc-programme-title">Tea</div>
         </div>
       </div>
 
@@ -1230,16 +1230,7 @@ flush_top: true
 
       <div class="rtc-programme-row">
         <div class="rtc-programme-time">
-          17:30&ndash;18:30
-        </div>
-        <div>
-          <div class="rtc-programme-title">Lightning Talks</div>
-        </div>
-      </div>
-
-      <div class="rtc-programme-row">
-        <div class="rtc-programme-time">
-          18:30&ndash;18:40
+          17:30&ndash;17:40
         </div>
         <div>
           <div class="rtc-programme-title">Closing Remarks</div>
@@ -1248,64 +1239,6 @@ flush_top: true
 
     </div>
   </section>
-
-
-  <!-- =====================================================
-       CALL FOR POSTERS AND LIGHTNING TALKS
-       ===================================================== -->
-
-  <section class="rtc-section" id="call-for-posters-and-lightning-talks">
-    <div class="rtc-section-header">
-      <h2>Posters and Lightning Talks</h2>
-    </div>
-
-
-    <p>
-      We invite students, early-career researchers, and members of the broader
-      research community to present their work at the workshop through
-      poster presentations and/or 10-minute lightning talks.
-      These sessions provide an opportunity to showcase recent research results,
-      ongoing work, emerging ideas, and interesting open problems in cryptography
-      and related areas of security. They aim to foster scientific discussions,
-      encourage constructive feedback, facilitate the exchange of ideas, and
-      create opportunities for collaboration.
-    </p>
-
-    <p>
-      We particularly encourage undergraduate and postgraduate students, PhD
-      scholars, and postdoctoral researchers to participate. Both completed
-      research and promising work in progress are welcome.
-      Participants may submit proposals for poster presentations,
-      lightning talks, or <strong>both</strong>. Interested participants are requested
-      to submit a title and abstract through the form below.
-    </p>
-    <p class="rtc-form-link">
-      <a href="https://forms.gle/ELicYZ7PabnnrPmp6" target="_blank" rel="noopener noreferrer">
-        Call for Poster Presentation and Lightning Talks form</a>
-    </p>
-    <p>
-      Submit your proposal by <strong>December 5, 2026, at 11:59 PM IST</strong>.
-      After the submission deadline, proposals will be reviewed and selected
-      based on their relevance to the workshop's themes and the available
-      presentation slots. Selected presenters will receive further instructions
-      after the deadline.
-    </p>
-
-    <p>
-      Posters will be presented during the tea breaks. Each lightning talk
-      has a total slot of 10 minutes.
-    </p>
-
-    <p>
-      Whether you plan to present or attend without presenting, please complete
-      the workshop participation form and the mandatory official FSTTCS registration.
-      See <a href="#participate">Participate</a> for the form, fees, and registration deadlines.
-    </p>
-
-  </section>
-
-
-
 
 
   <!-- =====================================================
@@ -1587,7 +1520,6 @@ flush_top: true
           <a href="#about-the-workshop">About the Workshop</a>
           <a href="#speakers">Invited Speakers</a>
           <a href="#schedule">Schedule</a>
-          <a href="#call-for-posters-and-lightning-talks">Posters &amp; Lightning Talks</a>
           <a href="#participate">Participate</a>
           <a href="#venue-travel">Venue &amp; Travel</a>
           <a href="#organisers">Organisers</a>
