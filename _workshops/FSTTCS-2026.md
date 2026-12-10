@@ -1468,6 +1468,35 @@ flush_top: true
 
 
   <!-- =====================================================
+       VOLUNTEERS
+       ===================================================== -->
+
+  <section class="rtc-section" id="volunteers">
+    <div class="rtc-section-header">
+      <h2>Volunteers</h2>
+    </div>
+
+    <div class="rtc-speaker-grid">
+      <div class="rtc-speaker">
+        <div class="rtc-speaker-photo">
+          <img src="{{ '/assets/img/FSTTCS-2026/yaashica-closeup.png' | relative_url }}" alt="Yaashica Bhatla">
+        </div>
+        <h3>Yaashica Bhatla</h3>
+        <div class="rtc-speaker-affiliation">IISER Pune</div>
+      </div>
+
+      <div class="rtc-speaker">
+        <div class="rtc-speaker-photo">
+          <img src="{{ '/assets/img/FSTTCS-2026/mritunjya-closeup.png' | relative_url }}" alt="Mritunjya Sharma">
+        </div>
+        <h3>Mritunjya Sharma</h3>
+        <div class="rtc-speaker-affiliation">IIT Delhi</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
        SPONSORS
        ===================================================== -->
 
@@ -1523,6 +1552,7 @@ flush_top: true
           <a href="#participate">Participate</a>
           <a href="#venue-travel">Venue &amp; Travel</a>
           <a href="#organisers">Organisers</a>
+          <a href="#volunteers">Volunteers</a>
           <a href="#sponsors">Sponsors</a>
           <a href="#questions">Questions?</a>
         </nav>
