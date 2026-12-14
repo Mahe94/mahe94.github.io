@@ -1137,7 +1137,7 @@ flush_top: true
           16:00&ndash;16:45
         </div>
         <div>
-          <div class="rtc-programme-title">Talk title to be announced</div>
+          <div class="rtc-programme-title">Improved Reduction in Cascade Construction</div>
           <div>Mridul Nandi</div>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
