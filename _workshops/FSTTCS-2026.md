@@ -978,6 +978,22 @@ flush_top: true
         </div>
       </a>
 
+      <a class="rtc-speaker" href="https://www.tcgcrest.org/people/mridul-nandi/">
+        <div class="rtc-speaker-photo">
+          <img src="{{ '/assets/img/FSTTCS-2026/mridul-cropped.png' | relative_url }}" alt="Mridul Nandi">
+        </div>
+        <h3>Mridul Nandi</h3>
+        <div class="rtc-speaker-affiliation">Indian Statistical Institute, Kolkata</div>
+      </a>
+
+      <a class="rtc-speaker" href="https://www.tcs.tifr.res.in/~ramprasad/">
+        <div class="rtc-speaker-photo">
+          <img src="{{ '/assets/img/FSTTCS-2026/ramprasad-cropped.png' | relative_url }}" alt="Ramprasad Saptharishi">
+        </div>
+        <h3>Ramprasad Saptharishi</h3>
+        <div class="rtc-speaker-affiliation">Tata Institute of Fundamental Research, Mumbai</div>
+      </a>
+
     </div>
 
   </section>
@@ -1118,8 +1134,22 @@ flush_top: true
 
       <div class="rtc-programme-row">
         <div class="rtc-programme-time">
-          16:00&ndash;18:00
+          16:00&ndash;16:45
         </div>
+        <div>
+          <div class="rtc-programme-title">Talk title to be announced</div>
+          <div>Mridul Nandi</div>
+          <details class="rtc-abstract rtc-bio">
+            <summary>Bio</summary>
+            <div class="rtc-abstract-content">
+              <p>Mridul Nandi is a Professor in the Applied Statistics Unit at the Indian Statistical Institute, Kolkata, and an Honorary Adjunct Professor at TCG CREST. His research focuses on symmetric cryptography, cryptographic algorithms, and security analysis. He earned his B.Stat, M.Stat, and PhD from the Indian Statistical Institute. His earlier appointments include a postdoctoral fellowship at the University of Waterloo and research positions at CINVESTAV, NIST, and George Washington University.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="rtc-programme-row">
+        <div class="rtc-programme-time">16:45&ndash;18:00</div>
         <div>
           <div class="rtc-programme-title">Panel Discussion</div>
         </div>
@@ -1185,7 +1215,7 @@ flush_top: true
 
       <div class="rtc-programme-row">
         <div class="rtc-programme-time">
-          14:00&ndash;15:30
+          14:00&ndash;14:45
         </div>
         <div>
           <div class="rtc-programme-title">Pseudorandom Error-Correcting Codes: Foundations, Constructions and Barriers</div>
@@ -1196,6 +1226,20 @@ flush_top: true
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
               <p>Venkata Koppula is an Assistant Professor in the Department of Computer Science and Engineering at IIT Delhi. His research interests are in theoretical cryptography, including both classical and quantum cryptography. Before joining IIT Delhi, he was a postdoctoral researcher at the Weizmann Institute of Science, hosted by Zvika Brakerski. He obtained his PhD from the University of Texas at Austin, advised by Brent Waters.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="rtc-programme-row">
+        <div class="rtc-programme-time">14:45&ndash;15:30</div>
+        <div>
+          <div class="rtc-programme-title">Incompressible Cryptography: How Much Must an Adversary Store?</div>
+          <div>Mahesh Sreekumar Rajasree</div>
+          <details class="rtc-abstract rtc-bio">
+            <summary>Bio</summary>
+            <div class="rtc-abstract-content">
+              <p>Mahesh Sreekumar Rajasree is an Assistant Professor at the University of Warsaw. His research focuses on public-key cryptography and quantum cryptography. Previously, he was a Postdoctoral Researcher at CISPA Helmholtz Center for Information Security, hosted by Prof. Nico Doettling. Before joining CISPA, he was a Postdoctoral Fellow at IITD under the guidance of Prof. Venkata Koppula. He completed his PhD and MTech at IIT Kanpur under Prof. Manindra Agrawal.</p>
             </div>
           </details>
         </div>
@@ -1215,14 +1259,15 @@ flush_top: true
           16:00&ndash;17:30
         </div>
         <div>
-          <div class="rtc-programme-title">Incompressible Cryptography: How Much Must an Adversary Store?</div>
+          <div class="rtc-programme-title">The Exponential Time Hypothesis is False</div>
           <div>
-            Mahesh Sreekumar Rajasree
+            Ramprasad Saptharishi
           </div>
+          <div>Shared with the <a href="https://vaishs.github.io/DepthTCS/index.html#ramprasad">Workshop on Exposition, Exploration, and Depth</a>.</div>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
-              <p>Mahesh Sreekumar Rajasree is an Assistant Professor at the University of Warsaw. His research focuses on public-key cryptography and quantum cryptography. Previously, he was a Postdoctoral Researcher at CISPA Helmholtz Center for Information Security, hosted by Prof. Nico Doettling. Before joining CISPA, he was a Postdoctoral Fellow at IITD under the guidance of Prof. Venkata Koppula. He completed his PhD and MTech at IIT Kanpur under Prof. Manindra Agrawal.</p>
+              <p>Ramprasad Saptharishi is an Associate Professor in the School of Technology and Computer Science at the Tata Institute of Fundamental Research, Mumbai. His research interests include arithmetic circuit complexity, pseudorandomness, and derandomization. He received his PhD from Chennai Mathematical Institute under Manindra Agrawal and held research positions at Microsoft Research India and Tel Aviv University before joining TIFR.</p>
             </div>
           </details>
         </div>
