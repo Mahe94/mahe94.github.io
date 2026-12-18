@@ -1078,18 +1078,9 @@ flush_top: true
         </div>
       </div>
 
-      <div class="rtc-programme-row rtc-programme-break">
-        <div class="rtc-programme-time">
-          12:00&ndash;13:30
-        </div>
-        <div>
-          <div class="rtc-programme-title">Lunch</div>
-        </div>
-      </div>
-
       <div class="rtc-programme-row">
         <div class="rtc-programme-time">
-          13:30&ndash;14:30
+          12:00&ndash;13:00
         </div>
         <div>
           <div class="rtc-programme-title">FracPlonk: Plonkish Proofs without Fiat-Shamir from Partial Fractions</div>
@@ -1102,6 +1093,24 @@ flush_top: true
               <p>Pratyay Mukherjee is a Principal Researcher at Hashgraph, a Visiting Scientist and Guest Faculty member at ISI Kolkata, and the Founder and Director of AlgoBengal Research Labs. His research encompasses cryptography and security, with recent work focusing on applications of cryptography in payments and blockchain.</p>
             </div>
           </details>
+        </div>
+      </div>
+
+      <div class="rtc-programme-row rtc-programme-break">
+        <div class="rtc-programme-time">
+          13:00&ndash;14:20
+        </div>
+        <div>
+          <div class="rtc-programme-title">Lunch</div>
+        </div>
+      </div>
+
+      <div class="rtc-programme-row rtc-programme-break">
+        <div class="rtc-programme-time">
+          14:20&ndash;14:30
+        </div>
+        <div>
+          <div class="rtc-programme-title">Group Photo</div>
         </div>
       </div>
 
