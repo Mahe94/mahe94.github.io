@@ -8,9 +8,6 @@ nav: true
 nav_order: 4
 ---
 
-* Upcoming Talks
-    * Scheduled speaker, [Recent Trends in Cryptography]({{ "/workshops/FSTTCS-2026/" | relative_url }}), FSTTCS 2026 workshop, IIT Delhi, 19–20 December 2026.
-
 * Invited Talks
     * _A simple compiler for CCA2-PRC in the standard model_, [Cryptography and Blockchain Group](https://www.crypto.edu.pl/), MIMUW, University of Warsaw, 2026 [<a href='../assets/pdf/slides/crypto_seminar_cca_prc.pdf'>Slides</a>]
     * _Limits of Black-Box Constructions of Pseudorandom Codes_, National Institute of Technology Calicut, India 2026 [<a href='../assets/pdf/slides/NITC_Talk.pdf'>Slides (IMDEA version)</a>]
@@ -31,6 +28,7 @@ nav_order: 4
 ---
 
 * Conference/Workshop Talks
+    * _Incompressible Cryptography: How Much Must an Adversary Store?_, [Recent Trends in Cryptography]({{ "/workshops/FSTTCS-2026/" | relative_url }}), FSTTCS 2026 workshop, IIT Delhi, 20 December 2026 [<a href="{{ '/assets/pdf/slides/workshops/FSTTCS-2026/incompressible-cryptography-fsttcs-2026.pdf' | relative_url }}">Slides</a>]
     * _A Note on Adaptive Security in Hierarchical Identity-Based Encryption_, CRYPTO 2025 [<a href="https://iacr.org/submit/files/slides/2025/crypto/crypto2025/419/419_slides.pdf">Slides</a>] 
     * _Non-Committing Identity-Based Encryption: Constructions and Applications_, PKC 2025 [<a href='../assets/pdf/slides/PKC 2025.pdf'>Slides</a>]
     * _Incompressible Functional Encryption_, ITCS 2025 [<a href='https://youtu.be/Kpc0q8SE3OA?list=PLeHhvTGj_0A90DKvYgkSKQwy4UAByJ6va'>Video</a>] [<a href='../assets/pdf/slides/ITCS 2025.pdf'>Slides</a>]

@@ -1037,6 +1037,7 @@ flush_top: true
         </div>
         <div>
           <div class="rtc-programme-title">Opening Remarks</div>
+          <a href="{{ '/assets/pdf/slides/workshops/FSTTCS-2026/FSTTCS-2026-Workshop-Opening-Presentation.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Opening slides (PDF)</a>
         </div>
       </div>
 
@@ -1261,6 +1262,7 @@ flush_top: true
         <div>
           <div class="rtc-programme-title">Incompressible Cryptography: How Much Must an Adversary Store?</div>
           <div>Mahesh Sreekumar Rajasree</div>
+          <a href="{{ '/assets/pdf/slides/workshops/FSTTCS-2026/incompressible-cryptography-fsttcs-2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Slides (PDF)</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
