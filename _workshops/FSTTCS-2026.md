@@ -227,6 +227,18 @@ flush_top: true
 
 /* ---------- General sections ---------- */
 
+.rtc-group-photo {
+  max-width: 900px;
+  margin: 2.5rem auto 0;
+}
+
+.rtc-group-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
 .rtc-section {
   max-width: none;
   margin: 0;
@@ -830,6 +842,10 @@ flush_top: true
     <p>
       The workshop aims to bring together graduate students, postdoctoral researchers, early-career academics, senior researchers, and experts from across the cryptography community to discuss some of the most significant recent developments. The program will feature a combination of introductory and advanced lectures delivered by leading researchers, focusing on influential ideas, techniques, and results that have shaped the field, including work appearing in leading international conferences in cryptography and theoretical computer science over the past few years.
     </p>
+
+    <figure class="rtc-group-photo">
+      <img src="{{ '/assets/img/FSTTCS-2026/FSTTCS-2026-group.jpg' | relative_url }}" alt="Workshop participants gathered for a group photo at IIT Delhi" loading="lazy">
+    </figure>
 
   </section>
 
