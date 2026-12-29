@@ -1059,6 +1059,7 @@ flush_top: true
           <div>
             Chethan Kamath
           </div>
+          <a href="https://drive.google.com/file/d/1zM4no_w9azRYd4-PWR6RPHd3UO2ewJ-k/view?usp=sharing" target="_blank" rel="noopener noreferrer">Slides (PDF)</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
@@ -1086,6 +1087,7 @@ flush_top: true
           <div>
             Sruthi Sekar
           </div>
+          <a href="https://drive.google.com/file/d/1A7W2raSKOKj6TkGohXdg98NLHTBckRb4/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Slides (PDF)</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
@@ -1104,6 +1106,7 @@ flush_top: true
           <div>
             Pratyay Mukherjee
           </div>
+          <a href="https://drive.google.com/file/d/1-mYXU7dhGjjVEZjVgdEUvf6CwQij54RL/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Slides</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
@@ -1140,6 +1143,7 @@ flush_top: true
           <div>
             Varun Narayanan
           </div>
+          <a href="https://drive.google.com/file/d/1tSOmv4V8XrDzpLvKxVCu_n_CraX3P93Z/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Slides</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
@@ -1194,6 +1198,7 @@ flush_top: true
           <div>
             Anshu Yadav
           </div>
+          <a href="https://docs.google.com/presentation/d/1-MkVILBeN23RZjJNgj9J8NFk8-7Cw_kU/edit?usp=drive_link&amp;ouid=113006682527466754628&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Slides</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
@@ -1221,6 +1226,7 @@ flush_top: true
           <div>
             Kabir Tomer
           </div>
+          <a href="https://docs.google.com/presentation/d/1kUVQ4YcD04zFGt_4uoUShLOaCzt3DjZ5/edit?usp=drive_link&amp;ouid=113006682527466754628&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Slides</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
@@ -1291,6 +1297,7 @@ flush_top: true
             Ramprasad Saptharishi
           </div>
           <div>Shared with the <a href="https://vaishs.github.io/DepthTCS/index.html#ramprasad">Workshop on Exposition, Exploration, and Depth</a>.</div>
+          <a href="https://www.tcs.tifr.res.in/~ramprasad/eth-false/" target="_blank" rel="noopener noreferrer">Talk webpage</a>
           <details class="rtc-abstract rtc-bio">
             <summary>Bio</summary>
             <div class="rtc-abstract-content">
